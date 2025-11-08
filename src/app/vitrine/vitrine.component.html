@@ -1,0 +1,120 @@
+<div class="container">
+  <header>
+    <div style="display:flex;gap:12px;align-items:center;">
+      <img src="logo.jpg"
+           alt="Cognitiex Logo"
+           class="header-logo-img">
+      <div>
+        <div style="font-weight:700">Cognitiex</div>
+        <div style="font-size: 12px; color: #6b7280">Automation • Follow-up • Security</div>
+      </div>
+    </div>
+    <nav>
+      <button class="btn-ghost">How it works</button>
+      <button class="btn-ghost">Pricing</button>
+      <button class="btn-ghost">Contact</button>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <div class="eyebrow">For finance teams — proven solution to recover lost revenue</div>
+      <h1 class="headline">
+        Stop losing deals — <span class="accent">automate sales & secure follow-ups</span><br>
+        with a guaranteed ROI in 90 days.
+      </h1>
+      <p class="sub">
+        We help finance companies running low on cash convert missed opportunities into real revenue fast.
+        Automation + compliance-grade security + measurable guarantee — built for European & Asian markets.
+      </p>
+
+      <div class="cta-row">
+        <button class="btn-primary" onclick="document.getElementById('lead').scrollIntoView({behavior:'smooth'})">
+          Start a guaranteed pilot
+        </button>
+        <button class="btn-ghost" onclick="document.getElementById('lead').scrollIntoView({behavior:'smooth'})">Learn more</button>
+      </div>
+
+      <div class="guarantee pulse">
+        ✅ <strong style="margin-left:6px">Guaranteed outcome:</strong> measurable uplift or full refund.
+      </div>
+
+      <div class="stats" aria-hidden="true">
+        <div class="stat">
+          <div class="big" data-target="28">0</div>
+          <div class="tiny">Average immediate uplift in closed deals</div>
+        </div>
+        <div class="stat">
+          <div class="big" data-target="120">0</div>
+          <div class="tiny">Average cash recovered in 90 days</div>
+        </div>
+        <div class="stat">
+          <div class="big">GDPR & SOC2</div>
+          <div class="tiny">Security & compliance built-in</div>
+        </div>
+      </div>
+
+      <div style="margin-top: 16px; color: #6b7280; font-size: 13px;">
+        <strong style="color:#fff">One small step:</strong> a 2-week risk-free pilot. We integrate your CRM, secure your data, and start recovering missed revenue.
+      </div>
+    </div>
+
+    <aside class="card" aria-label="Offer details">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <h4>90-day Pilot — Designed for CFOs & Head of Sales</h4>
+        <div class="pill">Limited — 6 pilots/month</div>
+      </div>
+
+      <div class="features">
+        <div class="feature">
+          <b>Automated Outreach</b>
+          AI sequences that recover stalled deals and re-engage warm prospects automatically.
+        </div>
+        <div class="feature">
+          <b>Intelligent Follow-up</b>
+          Time-based & behaviour triggers — fewer slips, faster closures.
+        </div>
+        <div class="feature">
+          <b>Compliance & Security</b>
+          End-to-end encryption, audit logs, and GDPR-ready flows.
+        </div>
+        <div class="feature">
+          <b>Clear ROI Tracking</b>
+          Dashboard shows recovered cash, conversion lift, and pilot ROI.
+        </div>
+      </div>
+
+      <div style="margin-top:10px;display:flex;justify-content:space-between;align-items:center">
+        <small style="color: #6b7280; font-size: 13px">No lock-in. Transparent pricing.</small>
+        <button class="btn-primary" style="padding:8px 12px;font-size:14px" onclick="document.getElementById('lead').scrollIntoView({behavior:'smooth'})">Start pilot</button>
+      </div>
+    </aside>
+  </section>
+
+  <section id="lead" style="margin-top:26px;">
+    <div class="card">
+      <h4 style="margin-bottom:8px">Request your risk-free pilot</h4>
+      <p style="color: #6b7280; font-size: 13px; margin-bottom: 10px">Spaces limited. Feasibility evaluated in 48h, deployment within 7 days.</p>
+
+      <form id="pilotForm" style="display:flex;gap:8px;flex-wrap:wrap">
+        <input required id="companyName" placeholder="Company name" style="flex:1;min-width:160px;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit">
+        <input required id="fullName" placeholder="Your name" style="flex:1;min-width:140px;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit">
+        <input required id="email" type="email" placeholder="Business email" style="flex:1;min-width:200px;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit">
+        <input id="revenue" placeholder="Monthly revenue (optional)" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit">
+        <button class="btn-primary" type="submit" style="flex-basis:200px">Request pilot  guaranteed</button>
+      </form>
+
+      <div style="margin-top: 10px; color: #6b7280; font-size: 13px;">
+        <strong>Risk-free guarantee:</strong> measurable uplift or full refund. KPI targets defined before start.
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;width:100%">
+      <div>© <strong>Cognitiex</strong> — Automation, follow-up & security for finance teams</div>
+      <div style="margin-top:6px">Privacy • Terms • Security</div>
+    </div>
+  </footer>
+</div>
+
